@@ -1,0 +1,7 @@
+Welcome to the Puzzle-Dragons wiki!
+
+Puzzle & Dragons戰友系統及資訊網
+https://pad.skyozora.com/
+
+智龙迷城车队阵型图制作工具
+https://mapaler.github.io/PADDashFormation/solo.html
